@@ -75,6 +75,16 @@ compliance:
   <img src="https://img.shields.io/badge/DISA-STIGs-37474F?style=flat-square" />
   <img src="https://img.shields.io/badge/Wiz-CNAPP-0254EC?style=flat-square" />
   <img src="https://img.shields.io/badge/Vanta-Compliance-5B3FD3?style=flat-square" />
+  <img src="https://img.shields.io/badge/Paramify-FedRAMP%20Docs-00A3A1?style=flat-square" />
+  <br/>
+  <img src="https://img.shields.io/badge/Prisma%20Cloud-F04E23?style=flat-square&logo=paloaltonetworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Falco-00AEC7?style=flat-square&logo=falco&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20GuardDuty-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20Security%20Hub-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Defender%20for%20Cloud-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/GCP%20Security%20Command%20Center-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
 
 ---
