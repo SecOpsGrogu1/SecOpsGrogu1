@@ -58,17 +58,21 @@ I spend a lot of time next to information assurance teams, and my favorite part 
 
 ```yaml
 compliance:
-  frameworks: [FedRAMP, NIST 800-53, SOC 2, CIS Benchmarks, DISA STIGs]
+  frameworks: [FedRAMP Rev 5, FedRAMP 20x, NIST 800-53, SOC 2, CIS Benchmarks, DISA STIGs]
   how:
     - controls mapped to code, not to a shared drive
     - policy checks in CI before anything reaches prod
     - drift detection that opens a ticket on its own
     - audit evidence collected automatically, every day
+    - FedRAMP 20x Key Security Indicators validated from live systems
+    - machine readable packages (OSCAL) instead of 500 page PDFs
   goal: continuous ATO without slowing anyone down
 ```
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FedRAMP-Ready-1F3A93?style=flat-square" />
+  <img src="https://img.shields.io/badge/FedRAMP-Rev%205-1F3A93?style=flat-square" />
+  <img src="https://img.shields.io/badge/FedRAMP-20x-0B5394?style=flat-square" />
+  <img src="https://img.shields.io/badge/OSCAL-Machine%20Readable-455A64?style=flat-square" />
   <img src="https://img.shields.io/badge/NIST-800--53-0B3D91?style=flat-square" />
   <img src="https://img.shields.io/badge/SOC%202-Type%20II-2E7D32?style=flat-square" />
   <img src="https://img.shields.io/badge/CIS-Benchmarks-0067B1?style=flat-square" />
