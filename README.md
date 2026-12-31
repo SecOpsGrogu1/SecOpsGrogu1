@@ -52,6 +52,33 @@ principles:
 
 ---
 
+### 🔐 Security and compliance as code
+
+I spend a lot of time next to information assurance teams, and my favorite part is making compliance something the platform just does. Instead of screenshots and spreadsheets, the evidence comes straight from the systems that are already running.
+
+```yaml
+compliance:
+  frameworks: [FedRAMP, NIST 800-53, SOC 2, CIS Benchmarks, DISA STIGs]
+  how:
+    - controls mapped to code, not to a shared drive
+    - policy checks in CI before anything reaches prod
+    - drift detection that opens a ticket on its own
+    - audit evidence collected automatically, every day
+  goal: continuous ATO without slowing anyone down
+```
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FedRAMP-Ready-1F3A93?style=flat-square" />
+  <img src="https://img.shields.io/badge/NIST-800--53-0B3D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/SOC%202-Type%20II-2E7D32?style=flat-square" />
+  <img src="https://img.shields.io/badge/CIS-Benchmarks-0067B1?style=flat-square" />
+  <img src="https://img.shields.io/badge/DISA-STIGs-37474F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wiz-CNAPP-0254EC?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vanta-Compliance-5B3FD3?style=flat-square" />
+</p>
+
+---
+
 ### 💬 Languages I write
 
 <p align="center">
@@ -100,8 +127,12 @@ principles:
 
 ### 📜 Certifications
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20Architect-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Professional Cloud Architect" />
+  <br/>
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Administrator%20(AZ--104)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Administrator AZ-104" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20DevOps%20Engineer%20Expert%20(AZ--400)-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps Engineer Expert AZ-400" />
 </p>
 
 ---
