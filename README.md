@@ -22,9 +22,6 @@ I build the platforms other engineers ship on. The goal is simple: make the secu
 
 Most days that means Kubernetes, Terraform and pipelines. Some days it means staring at a Grafana dashboard until the graph explains itself.
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
 
 ---
 
@@ -94,9 +91,6 @@ principles:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SecOpsGrogu1&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SecOpsGrogu1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trophies" />
-</p>
 
 ---
 
