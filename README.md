@@ -92,7 +92,7 @@ compliance:
 ### 💬 Languages I write
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,bash,powershell,js,ruby,groovy&perline=7" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,go,rust,bash,powershell,js,ruby&perline=7" alt="Languages" />
 </p>
 
 <p align="center">
@@ -110,7 +110,7 @@ compliance:
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,ansible,githubactions,jenkins,gitlab&perline=10" alt="Skills row 1" /><br/>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,redis,kafka,postgres,linux,bash,python,go&perline=10" alt="Skills row 2" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,redis,kafka,postgres,nginx,cloudflare,rabbitmq,linux&perline=10" alt="Skills row 2" />
 </p>
 
 <p align="center">
@@ -122,6 +122,14 @@ compliance:
   <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" />
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
   <img src="https://img.shields.io/badge/PagerDuty-06AC38?style=flat-square&logo=pagerduty&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Karpenter-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white" />
 </p>
 
 ---
