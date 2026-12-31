@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
+  <style>
+    .walk { animation: walk 9s linear infinite; }
+    @keyframes walk { from { transform: translateX(-120px); } to { transform: translateX(860px); } }
+    .legA { animation: legA 0.4s ease-in-out infinite alternate; transform-origin: top center; transform-box: fill-box; }
+    .legB { animation: legB 0.4s ease-in-out infinite alternate; transform-origin: top center; transform-box: fill-box; }
+    @keyframes legA { from { transform: rotate(22deg); } to { transform: rotate(-22deg); } }
+    @keyframes legB { from { transform: rotate(-22deg); } to { transform: rotate(22deg); } }
+    .tail { animation: wag 0.25s ease-in-out infinite alternate; transform-origin: 0% 100%; transform-box: fill-box; }
+    @keyframes wag { from { transform: rotate(-25deg); } to { transform: rotate(20deg); } }
+    .bob { animation: bob 0.4s ease-in-out infinite alternate; }
+    @keyframes bob { from { transform: translateY(0px); } to { transform: translateY(-3px); } }
+    .grass { animation: scroll 3s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+    .bubble { animation: pop 9s linear infinite; opacity: 0; }
+    @keyframes pop { 0%,30% { opacity: 0; } 35%,55% { opacity: 1; } 60%,100% { opacity: 0; } }
+  </style>
+  <rect x="0" y="100" width="800" height="20" fill="#203a43"/>
+  <g class="grass" fill="#36bcf7" opacity="0.5">
+    <rect x="0" y="98" width="4" height="4"/><rect x="40" y="98" width="4" height="4"/><rect x="80" y="98" width="4" height="4"/>
+    <rect x="120" y="98" width="4" height="4"/><rect x="160" y="98" width="4" height="4"/><rect x="200" y="98" width="4" height="4"/>
+    <rect x="240" y="98" width="4" height="4"/><rect x="280" y="98" width="4" height="4"/><rect x="320" y="98" width="4" height="4"/>
+    <rect x="360" y="98" width="4" height="4"/><rect x="400" y="98" width="4" height="4"/><rect x="440" y="98" width="4" height="4"/>
+    <rect x="480" y="98" width="4" height="4"/><rect x="520" y="98" width="4" height="4"/><rect x="560" y="98" width="4" height="4"/>
+    <rect x="600" y="98" width="4" height="4"/><rect x="640" y="98" width="4" height="4"/><rect x="680" y="98" width="4" height="4"/>
+    <rect x="720" y="98" width="4" height="4"/><rect x="760" y="98" width="4" height="4"/><rect x="800" y="98" width="4" height="4"/>
+    <rect x="840" y="98" width="4" height="4"/>
+  </g>
+  <g class="walk">
+    <g class="bubble">
+      <rect x="62" y="6" width="112" height="26" rx="6" fill="#ffffff"/>
+      <polygon points="76,32 86,32 78,40" fill="#ffffff"/>
+      <text x="118" y="24" font-family="Fira Code, monospace" font-size="12" fill="#0f2027" text-anchor="middle">kubectl get bones</text>
+    </g>
+    <rect class="legA" x="14" y="72" width="8" height="26" rx="3" fill="#b5651d"/>
+    <rect class="legB" x="26" y="72" width="8" height="26" rx="3" fill="#8b4513"/>
+    <rect class="legB" x="58" y="72" width="8" height="26" rx="3" fill="#b5651d"/>
+    <rect class="legA" x="70" y="72" width="8" height="26" rx="3" fill="#8b4513"/>
+    <g class="bob">
+      <rect class="tail" x="0" y="48" width="8" height="22" rx="4" fill="#b5651d"/>
+      <rect x="6" y="50" width="78" height="30" rx="14" fill="#d2873a"/>
+      <ellipse cx="34" cy="60" rx="10" ry="7" fill="#b5651d"/>
+      <rect x="76" y="50" width="6" height="22" rx="2" fill="#36bcf7"/>
+      <circle cx="80" cy="74" r="3" fill="#ffd166"/>
+      <rect x="78" y="30" width="36" height="32" rx="12" fill="#d2873a"/>
+      <rect x="104" y="44" width="18" height="14" rx="6" fill="#e9a35c"/>
+      <circle cx="120" cy="47" r="3.5" fill="#1b1b1b"/>
+      <rect x="82" y="26" width="12" height="22" rx="5" fill="#8b4513"/>
+      <circle cx="102" cy="40" r="3" fill="#1b1b1b"/>
+      <circle cx="103" cy="39" r="1" fill="#ffffff"/>
+      <rect x="110" y="56" width="6" height="7" rx="3" fill="#ef6f6c"/>
+    </g>
+  </g>
+</svg>
