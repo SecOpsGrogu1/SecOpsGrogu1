@@ -21,15 +21,15 @@
 
   <g class="mono">
     <text x="18" y="60" class="line l1"><tspan class="p">$</tspan><tspan class="c"> kubectl get nodes</tspan></text>
-    <text x="18" y="82" class="line l2 o">NAME              STATUS   ROLES    AGE   VERSION</text>
-    <text x="18" y="100" class="line l3"><tspan class="o">ip-10-0-1-21      </tspan><tspan class="g">Ready</tspan><tspan class="o">    worker   42d   v1.31</tspan></text>
-    <text x="18" y="118" class="line l4"><tspan class="o">ip-10-0-2-37      </tspan><tspan class="g">Ready</tspan><tspan class="o">    worker   42d   v1.31</tspan></text>
+    <text y="82" class="line l2"><tspan x="18" class="o">NAME</tspan><tspan x="170" class="o">STATUS</tspan><tspan x="245" class="o">ROLES</tspan><tspan x="320" class="o">AGE</tspan><tspan x="370" class="o">VERSION</tspan></text>
+    <text y="100" class="line l3"><tspan x="18" class="o">ip-10-0-1-21</tspan><tspan x="170" class="g">Ready</tspan><tspan x="245" class="o">worker</tspan><tspan x="320" class="o">42d</tspan><tspan x="370" class="o">v1.31</tspan></text>
+    <text y="118" class="line l4"><tspan x="18" class="o">ip-10-0-2-37</tspan><tspan x="170" class="g">Ready</tspan><tspan x="245" class="o">worker</tspan><tspan x="320" class="o">42d</tspan><tspan x="370" class="o">v1.31</tspan></text>
 
     <text x="18" y="146" class="line l5"><tspan class="p">$</tspan><tspan class="c"> terraform plan</tspan></text>
     <text x="18" y="166" class="line l6"><tspan class="g">No changes.</tspan><tspan class="o"> Your infrastructure matches the configuration.</tspan></text>
 
     <text x="18" y="194" class="line l7"><tspan class="p">$</tspan><tspan class="c"> argocd app sync platform</tspan></text>
-    <text x="18" y="214" class="line l8"><tspan class="o">Sync status: </tspan><tspan class="g">Synced</tspan><tspan class="o">   Health: </tspan><tspan class="g">Healthy</tspan></text>
+    <text x="18" y="214" class="line l8"><tspan class="o">Sync status: </tspan><tspan class="g">Synced</tspan><tspan class="o" x="230">Health: </tspan><tspan class="g">Healthy</tspan></text>
 
     <text x="18" y="242" class="line l9"><tspan class="p">$</tspan><tspan class="c"> echo "pager is quiet" </tspan><tspan class="y">☕</tspan></text>
     <rect x="236" y="232" width="9" height="14" class="cursor" opacity="0" fill="#e6edf3"/>
