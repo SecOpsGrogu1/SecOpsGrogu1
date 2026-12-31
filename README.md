@@ -22,6 +22,10 @@ I build the platforms other engineers ship on. The goal is simple: make the secu
 
 Most days that means Kubernetes, Terraform and pipelines. Some days it means staring at a Grafana dashboard until the graph explains itself.
 
+<p align="center">
+  <img src="./terminal.svg" alt="A good day in the terminal" width="90%" />
+</p>
+
 
 ---
 
@@ -48,6 +52,23 @@ principles:
 
 ---
 
+### 💬 Languages I write
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,go,bash,powershell,js,ruby,groovy&perline=7" alt="Languages" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rego-566366?style=for-the-badge&logo=openpolicyagent&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dockerfile-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Makefile-427819?style=for-the-badge&logo=gnu&logoColor=white" />
+</p>
+
+---
+
 ### 🛠️ Toolbox
 
 <p align="center">
@@ -65,6 +86,15 @@ principles:
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
   <img src="https://img.shields.io/badge/PagerDuty-06AC38?style=flat-square&logo=pagerduty&logoColor=white" />
 </p>
+
+---
+
+### ⚡ Fun facts
+
+- 🐕 My favorite on call buddy is at the bottom of this page
+- 🧯 Favorite incident is the one that never paged anyone
+- 📓 I write the postmortem even when nobody asks
+- ☕ Coffee to `kubectl` ratio is roughly 1:40
 
 ---
 
